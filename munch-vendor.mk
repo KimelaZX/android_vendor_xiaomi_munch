@@ -457,11 +457,18 @@ PRODUCT_PACKAGES += \
     com.qualcomm.qti.uceservice@2.3 \
     deviceInfoServiceModule \
     eglSubDriverAndroid \
+    eglSubDriverAndroid_202604 \
     libEGL_adreno \
+    libEGL_adreno_202604 \
     libGLESv1_CM_adreno \
+    libGLESv1_CM_adreno_202604 \
     libGLESv2_adreno \
+    libGLESv2_adreno_202604 \
+    libVkLayer_ADRENO_qprofiler \
     libq3dtools_adreno \
+    libq3dtools_adreno_202604 \
     libq3dtools_esx \
+    libq3dtools_esx_202604 \
     android.hardware.bluetooth@1.0-impl-qti \
     android.hardware.gatekeeper@1.0-impl-qti \
     android.hardware.gnss@2.1-impl-qti \
@@ -525,7 +532,9 @@ PRODUCT_PACKAGES += \
     libacdbloader \
     libacdbrtac \
     libadiertac \
+    libadreno_app_profiles_202604 \
     libadreno_utils \
+    libadreno_utils_202604 \
     libadsp_default_listener \
     libadsprpc \
     libalCFR \
@@ -604,6 +613,7 @@ PRODUCT_PACKAGES += \
     libdng_sdk2vendor \
     libdpmqmihal \
     libdpps \
+    libdrm_202604 \
     libdrmfs \
     libdrmtime \
     libdsi_netctrl \
@@ -630,7 +640,9 @@ PRODUCT_PACKAGES += \
     libgoodixhwfingerprint \
     libgps.utils \
     libgpudataproducer \
+    libgpudataproducer_202604 \
     libgsl \
+    libgsl_202604 \
     libhdmiedid \
     libhdmipassthru \
     libhdr_tm \
@@ -649,7 +661,9 @@ PRODUCT_PACKAGES += \
     liblbs_core \
     liblistensoundmodel2 \
     libllvm-glnext \
+    libllvm-glnext_202604 \
     libllvm-qcom \
+    libllvm-qgl \
     libloc_api_v02 \
     libloc_api_wds \
     libloc_core \
