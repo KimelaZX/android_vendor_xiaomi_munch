@@ -212,8 +212,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/munch/proprietary/vendor/etc/sap.conf:$(TARGET_COPY_OUT_VENDOR)/etc/sap.conf \
     vendor/xiaomi/munch/proprietary/vendor/etc/sec_config:$(TARGET_COPY_OUT_VENDOR)/etc/sec_config \
     vendor/xiaomi/munch/proprietary/vendor/etc/seccomp_policy/atfwd@2.0.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/atfwd@2.0.policy \
-    vendor/xiaomi/munch/proprietary/vendor/etc/seccomp_policy/codec2.vendor.base-arm.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/codec2.vendor.base-arm.policy \
-    vendor/xiaomi/munch/proprietary/vendor/etc/seccomp_policy/codec2.vendor.ext-arm.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/codec2.vendor.ext-arm.policy \
     vendor/xiaomi/munch/proprietary/vendor/etc/seccomp_policy/imsrtp.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/imsrtp.policy \
     vendor/xiaomi/munch/proprietary/vendor/etc/seccomp_policy/mediacodec.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/mediacodec.policy \
     vendor/xiaomi/munch/proprietary/vendor/etc/seccomp_policy/qti-systemd.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/qti-systemd.policy \
@@ -399,10 +397,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.vpp@1.1 \
     vendor.qti.hardware.vpp@1.2 \
     vendor.qti.hardware.vpp@1.3 \
-    btaudio_offload_if \
-    audio.primary.munch \
-    sound_trigger.primary.kona \
-    vendor.qti.hardware.bluetooth_audio@2.0-impl \
     libFileMux_proprietary \
     libOmxAacDec \
     libOmxAacEnc \
@@ -421,52 +415,12 @@ PRODUCT_PACKAGES += \
     libOmxVideoDSMode \
     libOmxVpp \
     libOmxWmaDec \
-    liba2dpoffload_munch \
-    libacdb-fts \
-    libacdbloader \
-    libacdbrtac \
-    libadiertac \
-    libadm \
-    libadpcmdec \
-    libaudcal \
-    libaudio_log_utils \
-    libaudioparsers \
-    libaudioroute_ext \
-    libbatterylistener \
-    libbluetooth_audio_session_qti \
-    libbluetooth_audio_session_qti_2_1 \
-    libcapiv2svacnn \
-    libcapiv2svarnn \
-    libcapiv2vop \
-    libcomprcapture \
     libdsd2pcm \
-    libexthwplugin \
     libfastcrc \
-    libgcs-calwrapper \
-    libgcs-ipc \
-    libgcs-osal \
-    libgcs \
-    libhdmiedid \
-    libhdmipassthru \
-    libhfp \
-    liblistensoundmodel2 \
     libmm-hdcpmgr \
     libmmosal_vendor \
     libmmrtpdecoder_proprietary \
     libmmrtpencoder_proprietary \
-    libmulawdec \
-    libqcodec2_base \
-    libqcodec2_basecodec \
-    libqcodec2_core \
-    libqcodec2_platform \
-    libqcodec2_utils \
-    libqcodec2_v4l2codec \
-    libqtigef \
-    libresampler \
-    libsmwrapper \
-    libsndmonitor \
-    libspkrprot \
-    libssrec \
     libwfdcodecv4l2_proprietary \
     libwfdcommonutils_proprietary \
     libwfdconfigutils_proprietary \
@@ -487,16 +441,10 @@ PRODUCT_PACKAGES += \
     libwfduibcsrc_proprietary \
     libwfduibcsrcinterface_proprietary \
     libwfdutils_proprietary \
-    libasphere \
-    libqcbassboost \
-    libqcreverb \
-    libqcvirt \
-    libshoebox \
-    vendor.qti.hardware.audiohalext@1.0 \
     vendor.qti.hardware.wifidisplaysession@1.0_vendor \
     vendor.qti.hardware.wifidisplaysessionl@1.0-halimpl \
-    libxlog \
     android.hardware.secure_element@1.0-impl \
+    btaudio_offload_if \
     com.qti.actuator.munch_ofilm_imx582_dw9800v_wide_actuator \
     com.qti.actuator.munch_sunny_ov64b40_dw9800v_wide_actuator \
     com.qti.eeprom.munch_aac_ov8856_gt24p64e_ultra_eeprom \
@@ -604,14 +552,17 @@ PRODUCT_PACKAGES += \
     android.hardware.bluetooth@1.0-impl-qti \
     android.hardware.gatekeeper@1.0-impl-qti \
     android.hardware.gnss@2.1-impl-qti \
+    audio.primary.munch \
     camera.qcom \
     com.qti.chi.override \
     displayfeature.default \
     fingerprint.fpc.default \
     fingerprint.goodix.default \
+    sound_trigger.primary.kona \
     vendor.qti.esepowermanager@1.1-impl \
     vendor.qti.gnss@4.0-impl \
     vendor.qti.hardware.alarm@1.0-impl \
+    vendor.qti.hardware.bluetooth_audio@2.0-impl \
     vendor.qti.hardware.bluetooth_sar@1.1-impl \
     vendor.qti.hardware.btconfigstore@1.0-impl \
     vendor.qti.hardware.capabilityconfigstore@1.0-impl \
@@ -651,6 +602,11 @@ PRODUCT_PACKAGES += \
     libStDrvInt \
     libSuperSensor \
     libSuperSensorCPU \
+    liba2dpoffload_munch \
+    libacdb-fts \
+    libacdbloader \
+    libacdbrtac \
+    libadiertac \
     libadsp_default_listener \
     libalCFR \
     libanc_dc_base \
@@ -668,8 +624,15 @@ PRODUCT_PACKAGES += \
     libasn1cper \
     libasn1crt \
     libasn1crtx \
+    libaudcal \
+    libaudio_log_utils \
+    libaudioparsers \
+    libaudioroute_ext \
     libbatching \
+    libbatterylistener \
     libbeauty_face_interface \
+    libbluetooth_audio_session_qti \
+    libbluetooth_audio_session_qti_2_1 \
     libbtnv \
     libc++_shared \
     libcacertclient \
@@ -687,6 +650,9 @@ PRODUCT_PACKAGES += \
     libcamxstatscore \
     libcamxswprocessalgo \
     libcamxtintlessalgo \
+    libcapiv2svacnn \
+    libcapiv2svarnn \
+    libcapiv2vop \
     libcdfw \
     libcdfw_remote_api \
     libcdsp_default_listener \
@@ -698,6 +664,7 @@ PRODUCT_PACKAGES += \
     libcneoplookup \
     libcneqmiutils \
     libcom.qti.chinodeutils \
+    libcomprcapture \
     libconfigdb \
     libcpion \
     libcvface_api \
@@ -720,10 +687,15 @@ PRODUCT_PACKAGES += \
     libdsutils \
     libdualcam_optical_zoom_control \
     libdualcam_video_optical_zoom \
+    libexthwplugin \
     libflaw \
     libfocus \
     libft2vendor \
     libgame_enhance \
+    libgcs-calwrapper \
+    libgcs-ipc \
+    libgcs-osal \
+    libgcs \
     libgdtap \
     libgeofencing \
     libgf_ca \
@@ -732,8 +704,11 @@ PRODUCT_PACKAGES += \
     libgnsspps \
     libgoodixhwfingerprint \
     libgps.utils \
+    libhdmiedid \
+    libhdmipassthru \
     libhdr_tm \
     libhexagon_nn_stub \
+    libhfp \
     libhta_hexagon_runtime \
     libhydra_common \
     libidl \
@@ -745,6 +720,7 @@ PRODUCT_PACKAGES += \
     libkeymasterprovision \
     libkeymasterutils \
     liblbs_core \
+    liblistensoundmodel2 \
     libloc_api_v02 \
     libloc_api_wds \
     libloc_core \
@@ -779,6 +755,7 @@ PRODUCT_PACKAGES += \
     libmmcamera_faceproc2 \
     libmodemapi \
     libmpbase \
+    libmulawdec \
     libmulticam_image_optical_zoom \
     libmulticam_optical_zoom_control \
     libmulticam_video_optical_zoom \
@@ -800,6 +777,12 @@ PRODUCT_PACKAGES += \
     libqcc_file_agent \
     libqcci_legacy \
     libqcmaputils \
+    libqcodec2_base \
+    libqcodec2_basecodec \
+    libqcodec2_core \
+    libqcodec2_platform \
+    libqcodec2_utils \
+    libqcodec2_v4l2codec \
     libqcrilFramework \
     libqcrildatactl \
     libqdi \
@@ -818,12 +801,14 @@ PRODUCT_PACKAGES += \
     libqrtr \
     libqseed3 \
     libqsocket \
+    libqtigef \
     libqtikeymaster4 \
     librcc \
     librelight_only \
     libremosaic_wrapper \
     libremosaichvx_stub \
     libremosaiclib \
+    libresampler \
     libril-qc-hal-qmi \
     libril-qc-logger \
     libril-qc-ltedirectdisc \
@@ -842,6 +827,7 @@ PRODUCT_PACKAGES += \
     libsettings \
     libslimclient \
     libsn100u_fw \
+    libsndmonitor \
     libsnpe_adsp \
     libsnpe_dsp_domains \
     libsnpe_dsp_domains_system \
@@ -855,11 +841,13 @@ PRODUCT_PACKAGES += \
     libsnsdiaglog \
     libsoc_helper \
     libspcom \
+    libspkrprot \
     libspl \
     libssc \
     libssc_default_listener \
     libssccalapi \
     libssd \
+    libssrec \
     libst_soft_isp_calc_exposure_shared \
     libst_soft_isp_shared \
     libswregistrationalgo \
@@ -901,6 +889,11 @@ PRODUCT_PACKAGES += \
     sensors.mius.proximity \
     sensors.ssc \
     sensors.touch \
+    libasphere \
+    libqcbassboost \
+    libqcreverb \
+    libqcvirt \
+    libshoebox \
     unnhal-acc-adreno \
     unnhal-acc-common \
     unnhal-acc-hta \
@@ -929,6 +922,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.gnss@4.0-service \
     vendor.qti.gnss@4.0 \
     vendor.qti.hardware.alarm@1.0 \
+    vendor.qti.hardware.audiohalext@1.0 \
     vendor.qti.hardware.bluetooth_sar@1.0 \
     vendor.qti.hardware.bluetooth_sar@1.1 \
     vendor.qti.hardware.cacert@1.0 \
@@ -1128,7 +1122,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.sensorscalibrate@1.0-service \
     vendor.qti.hardware.soter@1.0-service \
     vendor.qti.hardware.tui_comm@1.0-service-qti \
-    vendor.qti.media.c2@1.0-service \
     vendor.qti.secure_element@1.2-service \
     vendor.xiaomi.hardware.citsensorservice@1.1-service \
     vendor.xiaomi.hardware.displayfeature@1.0-service \
