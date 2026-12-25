@@ -350,47 +350,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/munch/proprietary/vendor/radio/qcril_database/upgrade/9_version_update_ecc_table.sql:$(TARGET_COPY_OUT_VENDOR)/radio/qcril_database/upgrade/9_version_update_ecc_table.sql
 
 PRODUCT_PACKAGES += \
-    eglSubDriverAndroid \
-    libEGL_adreno \
-    libGLESv1_CM_adreno \
-    libGLESv2_adreno \
-    libq3dtools_adreno \
-    libq3dtools_esx \
-    vulkan.adreno \
-    libC2D2 \
-    libCB \
-    libOpenCL \
-    libVkLayer_q3dtools \
-    libadreno_utils \
-    libadsprpc \
-    libc2d30_bltlib \
-    libcdsprpc \
-    libdiag \
-    libfastcvdsp_stub \
-    libfastcvopt \
-    libgpudataproducer \
-    libgsl \
-    libllvm-glnext \
-    libllvm-qcom \
-    libmdsprpc \
-    libscveCommon \
-    libscveCommon_stub \
-    libscveObjectSegmentation \
-    libscveObjectSegmentation_stub \
-    libscveObjectTracker \
-    libscveObjectTracker_stub \
-    libsdsprpc \
-    libsysmon_cdsp_skel \
-    libthermalclient \
-    libvppclient \
-    libvpphcp \
-    libvpphvx \
-    libvpplibrary \
-    vendor.qti.hardware.dsp@1.0 \
-    vendor.qti.hardware.vpp@1.1 \
-    vendor.qti.hardware.vpp@1.2 \
-    vendor.qti.hardware.vpp@1.3 \
-    libfastcrc \
     android.hardware.secure_element@1.0-impl \
     btaudio_offload_if \
     com.qti.actuator.munch_ofilm_imx582_dw9800v_wide_actuator \
@@ -497,6 +456,12 @@ PRODUCT_PACKAGES += \
     com.qualcomm.qti.uceservice@2.2 \
     com.qualcomm.qti.uceservice@2.3 \
     deviceInfoServiceModule \
+    eglSubDriverAndroid \
+    libEGL_adreno \
+    libGLESv1_CM_adreno \
+    libGLESv2_adreno \
+    libq3dtools_adreno \
+    libq3dtools_esx \
     android.hardware.bluetooth@1.0-impl-qti \
     android.hardware.gatekeeper@1.0-impl-qti \
     android.hardware.gnss@2.1-impl-qti \
@@ -522,6 +487,7 @@ PRODUCT_PACKAGES += \
     vendor.xiaomi.hardware.citsensorservice@1.1-impl \
     vendor.xiaomi.hardware.displayfeature@1.0-impl \
     vendor.xiaomi.hardware.touchfeature@1.0-impl \
+    vulkan.adreno \
     jcos_nq_client \
     lib-imscmservice \
     lib-imsdpl \
@@ -536,12 +502,15 @@ PRODUCT_PACKAGES += \
     lib-rtpsl \
     lib-siputility \
     lib-uceservice \
+    libC2D2 \
+    libCB \
     libGPQTEEC_vendor \
     libGPTEE_vendor \
     libGPreqcancel \
     libGPreqcancel_svc \
     libHalSuperSensorServer \
     libMIAIHDRhvx_interface \
+    libOpenCL \
     libQSEEComAPI \
     libQTEEConnector_listener \
     libQTEEConnector_vendor \
@@ -550,12 +519,15 @@ PRODUCT_PACKAGES += \
     libStDrvInt \
     libSuperSensor \
     libSuperSensorCPU \
+    libVkLayer_q3dtools \
     liba2dpoffload_munch \
     libacdb-fts \
     libacdbloader \
     libacdbrtac \
     libadiertac \
+    libadreno_utils \
     libadsp_default_listener \
+    libadsprpc \
     libalCFR \
     libanc_dc_base \
     libaoa \
@@ -583,6 +555,7 @@ PRODUCT_PACKAGES += \
     libbluetooth_audio_session_qti_2_1 \
     libbtnv \
     libc++_shared \
+    libc2d30_bltlib \
     libcacertclient \
     libcamera_dirty \
     libcamera_nn_stub \
@@ -604,6 +577,7 @@ PRODUCT_PACKAGES += \
     libcdfw \
     libcdfw_remote_api \
     libcdsp_default_listener \
+    libcdsprpc \
     libcdsprpc_system \
     libchilog \
     libclient2slpi.notifier \
@@ -621,6 +595,7 @@ PRODUCT_PACKAGES += \
     libcvp_common \
     libcvpcpuRev_skel \
     libdataitems \
+    libdiag \
     libdisp-aba \
     libdisplayfeature \
     libdisplayfeatureservice \
@@ -636,6 +611,8 @@ PRODUCT_PACKAGES += \
     libdualcam_optical_zoom_control \
     libdualcam_video_optical_zoom \
     libexthwplugin \
+    libfastcvdsp_stub \
+    libfastcvopt \
     libflaw \
     libfocus \
     libft2vendor \
@@ -652,6 +629,8 @@ PRODUCT_PACKAGES += \
     libgnsspps \
     libgoodixhwfingerprint \
     libgps.utils \
+    libgpudataproducer \
+    libgsl \
     libhdmiedid \
     libhdmipassthru \
     libhdr_tm \
@@ -669,6 +648,8 @@ PRODUCT_PACKAGES += \
     libkeymasterutils \
     liblbs_core \
     liblistensoundmodel2 \
+    libllvm-glnext \
+    libllvm-qcom \
     libloc_api_v02 \
     libloc_api_wds \
     libloc_core \
@@ -681,6 +662,7 @@ PRODUCT_PACKAGES += \
     liblqe \
     libmdmdetect \
     libmdmimgload \
+    libmdsprpc \
     libmiai_portraitsupernight \
     libmialgo_ai_vision \
     libmialgo_ie_capture \
@@ -763,11 +745,18 @@ PRODUCT_PACKAGES += \
     libril-qc-radioconfig \
     librilqmiservices \
     librpmb \
+    libscveCommon \
+    libscveCommon_stub \
+    libscveObjectSegmentation \
+    libscveObjectSegmentation_stub \
+    libscveObjectTracker \
+    libscveObjectTracker_stub \
     libsdm-color \
     libsdm-colormgr-algo \
     libsdm-diag \
     libsdm-disp-vndapis \
     libsdmextension \
+    libsdsprpc \
     libsecureui \
     libsecureui_svcsock \
     libsensorcal \
@@ -802,7 +791,9 @@ PRODUCT_PACKAGES += \
     libswvdec \
     libsymphony-cpu \
     libsynx \
+    libsysmon_cdsp_skel \
     libsystem_health_mon \
+    libthermalclient \
     libthreadutils \
     libtime_genoff \
     libtinyxml2_1 \
@@ -814,6 +805,10 @@ PRODUCT_PACKAGES += \
     libvideoBokeh \
     libvideofilter_only \
     libvidhance \
+    libvppclient \
+    libvpphcp \
+    libvpphvx \
+    libvpplibrary \
     libwa_depth \
     libwa_refocus \
     libwa_rtdof \
@@ -885,6 +880,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.data.latency@1.0 \
     vendor.qti.hardware.data.lce@1.0 \
     vendor.qti.hardware.data.qmi@1.0 \
+    vendor.qti.hardware.dsp@1.0 \
     vendor.qti.hardware.fm@1.0 \
     vendor.qti.hardware.mwqemadapter@1.0 \
     vendor.qti.hardware.qccsyshal@1.0 \
@@ -925,6 +921,9 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.slmadapter@1.0 \
     vendor.qti.hardware.soter@1.0 \
     vendor.qti.hardware.tui_comm@1.0 \
+    vendor.qti.hardware.vpp@1.1 \
+    vendor.qti.hardware.vpp@1.2 \
+    vendor.qti.hardware.vpp@1.3 \
     vendor.qti.ims.callcapability@1.0 \
     vendor.qti.ims.callinfo@1.0 \
     vendor.qti.ims.factory@1.0 \
@@ -1096,9 +1095,6 @@ PRODUCT_PACKAGES += \
     dpmd
 
 PRODUCT_PACKAGES += \
-    vendor_lib_libEGL_adreno_so \
-    vendor_lib_libGLESv2_adreno_so \
-    vendor_lib_libq3dtools_adreno_so \
     vendor_lib64_libEGL_adreno_so \
     vendor_lib64_libGLESv2_adreno_so \
     vendor_lib64_libq3dtools_adreno_so
